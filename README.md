@@ -14,6 +14,10 @@ Meridian is a Business Operations & Intelligence console for monitoring workflow
   <img src="docs/screenshots/workflows.png" width="70%" alt="Meridian workflow queue with status filters and execution details">
 </p>
 
+## Narrated demo
+
+[Watch or download the 70-second narrated product walkthrough](docs/meridian-demo.mp4) (1080p MP4). All console metrics shown are simulated sample data.
+
 ## Highlights
 
 - Operations dashboard with revenue and throughput KPIs, SLA compliance, department health, charts, and telemetry.
